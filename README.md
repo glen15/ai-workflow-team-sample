@@ -19,6 +19,10 @@ AI 워크플로우 수업에서 팀 GitHub 협업을 연습하기 위한 예시 
 | 참고 자료 정리 | `docs/references/{topic}.md` |
 | 팀 작업 규칙 보강 | `docs/team-rules.md` |
 
+## 팀원 기록
+
+- [glen15](docs/members/glen15.md): 팀 repo 구조와 PR 흐름 정리
+
 ## 브랜치 이름 규칙
 
 ```text
